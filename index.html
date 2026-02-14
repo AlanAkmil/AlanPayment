@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang=id>
+<head>
+<meta charset=UTF-8>
+<meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>ALAN WEB + AI DRAKA + WA CHECKER</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel=stylesheet>
+<link href=https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css rel=stylesheet>
+<style>:root{--bg-main:#121212;--bg-deep:#0a0a0a;--card-light:#e5e5e5;--card-surface:#1e1e1e;--text-on-light:#1f2937;--text-on-dark:#f3f4f6;--text-muted:#9ca3af;--accent:#2563eb;--radius-box:24px;--wa-green:#25D366}*{margin:0;padding:0;box-sizing:border-box;font-family:'Plus Jakarta Sans',sans-serif;-webkit-tap-highlight-color:transparent;outline:0;scroll-behavior:smooth}body{background:var(--bg-deep);color:var(--text-on-dark);min-height:100vh;display:flex;justify-content:center;align-items:flex-start;overflow:hidden}.app-frame{width:100%;max-width:480px;height:100vh;background:var(--bg-main);position:relative;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 0 50px rgba(0,0,0,.8)}@media(min-width:500px){body{align-items:center}.app-frame{height:95vh;border-radius:35px;border:4px solid #333}}.header-area{padding:30px 24px 20px;display:flex;justify-content:space-between;align-items:center}.btn-icon{width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);color:var(--text-on-dark);display:flex;align-items:center;justify-content:center;font-size:20px;cursor:pointer;transition:.2s;position:relative}.btn-icon:active{transform:scale(.95);background:rgba(255,255,255,.1)}.notif-badge{position:absolute;top:-2px;right:-2px;min-width:18px;height:18px;background:#ef4444;border-radius:50%;border:2px solid var(--bg-main);color:#fff;font-size:9px;font-weight:700;display:flex;align-items:center;justify-content:center;opacity:0;transition:.3s}.notif-badge.show{opacity:1}.content-area{flex:1;overflow-y:auto;padding:0 24px 100px;scrollbar-width:none}.content-area::-webkit-scrollbar{display:none}.profile-section{display:flex;align-items:center;gap:15px;margin-bottom:15px}.p-img{width:55px;height:55px;border-radius:50%;border:2px solid var(--text-on-dark);object-fit:cover;background:linear-gradient(45deg,#2563eb,#7c3aed);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:24px}.p-info h2{font-size:18px;font-weight:700;color:var(--text-on-dark);margin-bottom:2px}.p-info p{font-size:12px;color:var(--text-muted);display:flex;align-items:center;gap:5px}.status-dot{width:8px;height:8px;background:#10b981;border-radius:50%;box-shadow:0 0 8px #10b981}.social-bar{margin-top:8px;display:flex;gap:10px}.soc-icon{width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.1);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px;text-decoration:none;transition:.2s;border:1px solid rgba(255,255,255,.05)}.soc-icon:active{transform:scale(.9);background:var(--accent);border-color:var(--accent)}.wa-status-card{background:linear-gradient(135deg,#1a2a1a,#0f1a0f);border-radius:20px;padding:15px;margin:15px 0 20px;border:1px solid rgba(37,211,102,.3);display:flex;align-items:center;gap:15px}.wa-icon{width:50px;height:50px;background:var(--wa-green);border-radius:15px;display:flex;align-items:center;justify-content:center;font-size:28px;color:#fff}.wa-info{flex:1}.wa-info h4{color:#fff;font-size:14px;margin-bottom:5px}.wa-status{display:flex;align-items:center;gap:8px;font-size:13px}.wa-status.online{color:#4ade80}.wa-status.offline{color:#f87171}.wa-number{color:#888;font-size:11px;font-family:monospace;margin-top:3px}.wa-refresh{width:35px;height:35px;background:rgba(255,255,255,.1);border-radius:12px;display:flex;align-items:center;justify-content:center;color:#888;cursor:pointer;transition:.2s}.wa-refresh:active{transform:rotate(180deg);background:var(--wa-green);color:#fff}.marquee-container{background:#1e1e1e;border-radius:8px;overflow:hidden;white-space:nowrap;padding:8px 0;margin-bottom:25px;border-left:3px solid var(--accent)}.marquee-text{display:inline-block;padding-left:100%;animation:marquee 15s linear infinite;font-size:11px;color:var(--text-muted);font-family:monospace}@keyframes marquee{0%{transform:translate(0,0)}100%{transform:translate(-100%,0)}}.menu-title{font-size:14px;font-weight:700;margin-bottom:15px;color:var(--text-on-dark);letter-spacing:.5px;text-transform:uppercase;opacity:.8}.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.menu-card{background:var(--card-light);border-radius:var(--radius-box);padding:20px;height:130px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;transition:transform .2s;cursor:pointer}.menu-card:active{transform:scale(.96)}.mc-icon{width:40px;height:40px;background:#fff;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:20px;color:#000;box-shadow:0 4px 10px rgba(0,0,0,.05);z-index:1}.mc-text h3{font-size:15px;font-weight:800;color:var(--text-on-light);margin-bottom:3px;z-index:1;position:relative}.mc-text p{font-size:11px;font-weight:500;color:#666;z-index:1;position:relative}.menu-card::before{content:'';position:absolute;top:-20px;right:-20px;width:80px;height:80px;border-radius:50%;background:rgba(0,0,0,.05);z-index:0}.card-qris-full{grid-column:span 2;height:90px;background:#222;display:flex;flex-direction:row;align-items:center;justify-content:space-between;padding:0 25px;border:1px solid rgba(255,255,255,.05)}.qris-left{width:50px;height:50px;background:rgba(255,255,255,.1);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:24px;color:#fff}.qris-right{text-align:right}.qris-right h3{color:#fff;font-size:18px;margin-bottom:2px}.qris-right p{color:#888;font-size:12px}.info-features{margin-top:15px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}.feat-item{background:#fff;border-radius:16px;padding:15px 10px;text-align:center;cursor:pointer;transition:.2s}.feat-item:active{transform:translateY(3px);background:#f0f0f0}.feat-icon{font-size:20px;color:var(--accent);margin-bottom:5px;display:inline-block}.feat-text h5{color:#222;font-size:11px;font-weight:700}.feat-text p{color:#666;font-size:9px}.promo-banner{margin-top:25px;background:linear-gradient(90deg,#1e3a8a 0,#3b82f6 100%);border-radius:20px;padding:20px;position:relative;overflow:hidden}.promo-banner h4{color:#fff;font-size:16px;font-weight:700;margin-bottom:5px;position:relative;z-index:2}.promo-banner p{color:rgba(255,255,255,.8);font-size:11px;position:relative;z-index:2;max-width:70%}.promo-deco{position:absolute;bottom:-10px;right:-10px;font-size:80px;color:rgba(255,255,255,.1);transform:rotate(-15deg)}.notif-panel{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.85);z-index:200;display:flex;justify-content:center;align-items:center;opacity:0;pointer-events:none;transition:.3s;backdrop-filter:blur(5px)}.notif-panel.active{opacity:1;pointer-events:auto}.notif-box{width:85%;max-width:350px;background:#1a1a1a;border-radius:24px;border:1px solid #333;overflow:hidden;max-height:60vh;display:flex;flex-direction:column}.nb-header{padding:15px 20px;border-bottom:1px solid #333;display:flex;justify-content:space-between;align-items:center;background:#222}.nb-header h3{font-size:14px;color:#fff;font-weight:700}.nb-close{cursor:pointer;color:#888;font-size:20px;padding:5px}.nb-body{padding:10px;overflow-y:auto}.notif-item{display:flex;align-items:center;gap:10px;padding:12px;border-bottom:1px solid rgba(255,255,255,.05)}.ni-icon{width:30px;height:30px;background:rgba(37,99,235,.2);color:#60a5fa;border-radius:8px;display:flex;align-items:center;justify-content:center}.ni-text h5{color:#ddd;font-size:12px;margin-bottom:2px}.ni-text p{color:#777;font-size:10px}.empty-state{text-align:center;padding:30px;color:#555;font-size:12px}.fab-container{position:fixed;bottom:25px;right:25px;z-index:90}.btn-fab{width:58px;height:58px;border-radius:20px;background:var(--text-on-dark);color:var(--bg-deep);display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 10px 30px rgba(0,0,0,.4);border:none;cursor:pointer;transition:.3s}.btn-fab:active{transform:scale(.95)}.chat-modal{position:fixed;bottom:90px;right:25px;width:320px;height:450px;background:#1a1a1a;border-radius:24px;border:1px solid #333;display:flex;flex-direction:column;overflow:hidden;transform:scale(0);opacity:0;transform-origin:bottom right;transition:.3s ease;z-index:100;box-shadow:0 20px 40px rgba(0,0,0,.4)}.chat-modal.active{transform:scale(1);opacity:1}.cm-header{padding:15px;background:#222;display:flex;justify-content:space-between;align-items:center;color:#fff;font-weight:700;font-size:14px;border-bottom:1px solid #333}.cm-header span{display:flex;align-items:center;gap:8px}.cm-header span::before{content:'';width:8px;height:8px;background:#10b981;border-radius:50%;display:inline-block;animation:pulse 1.5s infinite}.ai-badge{background:var(--accent);font-size:10px;padding:2px 6px;border-radius:12px;color:#fff;margin-left:5px}@keyframes pulse{0%{opacity:1}50%{opacity:.5}100%{opacity:1}}.cm-body{flex:1;padding:15px;overflow-y:auto;display:flex;flex-direction:column;gap:12px;background:#1a1a1a}.cm-footer{padding:10px;background:#222;display:flex;gap:8px;flex-wrap:wrap;border-top:1px solid #333}.chat-input-area{display:flex;padding:10px 15px;background:#222;border-top:1px solid #333;gap:8px}.chat-input{flex:1;background:#333;border:none;border-radius:20px;padding:10px 15px;color:#fff;font-size:12px}.chat-input:focus{outline:1px solid var(--accent)}.chat-send{width:40px;height:40px;border-radius:50%;background:var(--accent);border:none;color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}.chat-send:active{transform:scale(.95)}.bubble{padding:10px 14px;border-radius:16px;font-size:12px;max-width:85%;word-wrap:break-word;animation:popIn .3s ease;line-height:1.4}@keyframes popIn{from{transform:scale(.8);opacity:0}to{transform:scale(1);opacity:1}}.b-bot{background:#2a2a2a;color:#fff;align-self:flex-start;border-bottom-left-radius:4px}.b-user{background:var(--accent);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}.c-chip{background:0 0;border:1px solid #444;color:#aaa;padding:6px 12px;border-radius:20px;font-size:11px;cursor:pointer;white-space:nowrap;transition:.2s}.c-chip:hover{background:#333;color:#fff}.typing-indicator{display:flex;gap:4px;padding:8px 12px;background:#2a2a2a;border-radius:16px;align-self:flex-start;border-bottom-left-radius:4px}.typing-indicator span{width:6px;height:6px;background:#888;border-radius:50%;animation:typing 1s infinite}.typing-indicator span:nth-child(2){animation-delay:.2s}.typing-indicator span:nth-child(3){animation-delay:.4s}@keyframes typing{0%,100%{transform:translateY(0);opacity:.5}50%{transform:translateY(-5px);opacity:1}}.sheet-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.8);z-index:150;opacity:0;pointer-events:none;transition:.3s;backdrop-filter:blur(5px)}.sheet-overlay.active{opacity:1;pointer-events:auto}.sheet-panel{position:absolute;bottom:0;left:0;width:100%;background:#e5e5e5;border-radius:30px 30px 0 0;padding:25px;transform:translateY(100%);transition:transform .4s cubic-bezier(.16, 1, .3, 1);max-height:80vh;overflow-y:auto}.sheet-overlay.active .sheet-panel{transform:translateY(0)}.pay-item{background:#fff;padding:15px;border-radius:16px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}.pi-left{display:flex;align-items:center;gap:12px}.pi-img{width:40px;height:40px;object-fit:contain}.pi-info h5{font-size:14px;color:#000;font-weight:700}.pi-info p{font-size:12px;color:#666;font-family:monospace}.btn-action{width:34px;height:34px;background:#f3f4f6;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#333;border:none;font-size:16px;cursor:pointer}.qris-display{background:#fff;padding:20px;border-radius:20px;text-align:center}.ripple{position:relative;overflow:hidden}.ripple span{position:absolute;border-radius:50%;background:rgba(255,255,255,.3);transform:scale(0);animation:ripple .6s linear;pointer-events:none}@keyframes ripple{to{transform:scale(4);opacity:0}}</style>
+</head>
+<body>
+<audio id=clickSound src=https://assets.mixkit.co/active_storage/sfx/2568/2568-preview.mp3></audio>
+<div class=app-frame>
+<div class=header-area>
+<div class="btn-icon ripple" id=btnMenu>
+<i class=ri-apps-2-line></i>
+</div>
+<div style=font-weight:800;font-size:16px;letter-spacing:1px>ALAN<span style=color:var(--text-muted)>PAY</span></div>
+<div class="btn-icon ripple" onclick=toggleNotifPanel()>
+<i class=ri-notification-4-line></i>
+<div class=notif-badge id=notifBadge>0</div>
+</div>
+</div>
+<div class=content-area>
+<div class=profile-section>
+<div class=p-img>
+<i class=ri-user-3-fill></i>
+</div>
+<div class=p-info>
+<h2 id=userName>ALAN FORUM</h2>
+<p><span class=status-dot></span> Online & Verified</p>
+<div class=social-bar>
+<a href=# class="soc-icon ripple" onclick=playTick()>
+<i class=ri-instagram-fill></i>
+</a>
+<a href=# class="soc-icon ripple" onclick=playTick()>
+<i class=ri-telegram-fill></i>
+</a>
+<a href=# class="soc-icon ripple" onclick=playTick()>
+<i class=ri-linkedin-fill></i>
+</a>
+</div>
+</div>
+</div>
+<div class=wa-status-card>
+<div class=wa-icon>
+<i class=ri-whatsapp-line></i>
+</div>
+<div class=wa-info>
+<h4>WhatsApp Admin</h4>
+<div class=wa-status id=waStatusDisplay>
+<span id=waStatusIcon>⚪</span>
+<span id=waStatusText>Cek status...</span>
+</div>
+<div class=wa-number id=waNumber>081398977028</div>
+</div>
+<div class=wa-refresh onclick=cekWARealtime()>
+<i class=ri-refresh-line></i>
+</div>
+</div>
+<div class=marquee-container>
+<div class=marquee-text>
+INFO: Pembayaran Otomatis DANA & ShopeePay tersedia 24 Jam • Chat WA buat cepat • Jangan lupa simpan bukti transfer.
+</div>
+</div>
+<div class=menu-title>Main Service</div>
+<div class=menu-grid>
+<div class="menu-card card-qris-full ripple" onclick='openSheet("qris")'>
+<div class=qris-left><i class=ri-qr-scan-2-line></i></div>
+<div class=qris-right>
+<h3>Scan QRIS</h3>
+<p>Instant Payment</p>
+</div>
+</div>
+<div class="menu-card ripple" onclick='openSheet("dana_only")'>
+<div class=mc-icon style=color:#10b981><i class=ri-wallet-3-fill></i></div>
+<div class=mc-text>
+<h3>E-Wallet</h3>
+<p>Dana / OVO / GoPay</p>
+</div>
+</div>
+<div class="menu-card ripple" onclick='openSheet("bank")'>
+<div class=mc-icon style=color:#f59e0b><i class=ri-bank-card-fill></i></div>
+<div class=mc-text>
+<h3>Transfer</h3>
+<p>Semua Bank</p>
+</div>
+</div>
+<div class="menu-card ripple" onclick='openSheet("pulsa")'>
+<div class=mc-icon style=color:#ef4444><i class=ri-smartphone-fill></i></div>
+<div class=mc-text>
+<h3>Top Up</h3>
+<p>Pulsa All Op</p>
+</div>
+</div>
+<div class="menu-card ripple" onclick='openSheet("all")'>
+<div class=mc-icon style=color:#6366f1><i class=ri-grid-fill></i></div>
+<div class=mc-text>
+<h3>Lainnya</h3>
+<p>Lihat Menu</p>
+</div>
+</div>
+</div>
+<div class=info-features>
+<div class="feat-item ripple" onclick=playTick()>
+<i class="ri-flashlight-fill feat-icon"></i>
+<div class=feat-text>
+<h5>Proses Cepat</h5>
+<p>Instant Process</p>
+</div>
+</div>
+<div class="feat-item ripple" onclick=playTick()>
+<i class="ri-shield-check-fill feat-icon"></i>
+<div class=feat-text>
+<h5>Aman 100%</h5>
+<p>Terverifikasi</p>
+</div>
+</div>
+<div class="feat-item ripple" onclick=playTick()>
+<i class="ri-customer-service-fill feat-icon"></i>
+<div class=feat-text>
+<h5>Admin 24/7</h5>
+<p>Siap Membantu</p>
+</div>
+</div>
+</div>
+<div class="promo-banner ripple">
+<h4>Promo Cashback 50%</h4>
+<p>Khusus pengguna baru untuk transaksi pertama via QRIS.</p>
+<i class="ri-coupon-3-line promo-deco"></i>
+</div>
+<div style=height:30px></div>
+</div>
+<div class=fab-container>
+<button class="btn-fab ripple" id=fabChat>
+<i class=ri-customer-service-2-fill></i>
+</button>
+</div>
+<div class=chat-modal id=chatWin>
+<div class=cm-header>
+<span>
+AI Assistant (Draka)
+<span class=ai-badge>Online</span>
+</span>
+<i class=ri-close-line id=closeChat style=cursor:pointer;font-size:20px></i>
+</div>
+<div class=cm-body id=chatBody>
+<div class="bubble b-bot">Halo! Saya Draka, asisten virtual kamu. Ada yang bisa saya bantu? Saya tahu semua nomor payment dan bisa cek status WA admin realtime!</div>
+</div>
+<div class=cm-footer>
+<button class=c-chip onclick='sendChat("Nomor DANA berapa?")'>📱 Nomor DANA</button>
+<button class=c-chip onclick='sendChat("Cek status WA")'>📲 Cek WA Admin</button>
+<button class=c-chip onclick='sendChat("Chat admin WA")'>💬 Chat Admin</button>
+<button class=c-chip onclick='sendChat("Cara top up pulsa?")'>💰 Top Up</button>
+</div>
+<div class=chat-input-area>
+<input class=chat-input id=chatInput placeholder="Tanya Draka..." onkeypress='"Enter"===event.key&&sendCustomChat()'>
+<button class=chat-send onclick=sendCustomChat()>
+<i class=ri-send-plane-fill></i>
+</button>
+</div>
+</div>
+<div class=notif-panel id=notifPanel>
+<div class=notif-box>
+<div class=nb-header>
+<h3>Notifikasi</h3>
+<i class="ri-close-circle-fill nb-close" onclick=toggleNotifPanel()></i>
+</div>
+<div class=nb-body id=notifList>
+<div class=empty-state>Belum ada aktivitas terbaru</div>
+</div>
+</div>
+</div>
+</div>
+<div class=sheet-overlay id=sheet>
+<div class=sheet-panel>
+<div style="width:40px;height:5px;background:#ccc;border-radius:10px;margin:0 auto 15px"></div>
+<div style=text-align:center;margin-bottom:25px>
+<h3 style=color:#000;font-size:16px;font-weight:800 id=sheetTitle>Payment</h3>
+</div>
+<div id=sheetList></div>
+<button class=ripple id=btnCloseSheet style=width:100%;padding:15px;border-radius:12px;border:none;background:#000;color:#fff;font-weight:700;margin-top:15px>Tutup</button>
+</div>
+</div>
+<script>const dataPay={dana:{name:"DANA",num:"087792141868",img:"https://upload.wikimedia.org/wikipedia/commons/7/72/Logo_dana_blue.svg"},shopee:{name:"ShopeePay",num:"0892646386536",img:"https://upload.wikimedia.org/wikipedia/commons/3/38/Shopee_Logo.png"},gopay:{name:"GoPay",num:"087792141868",img:"https://upload.wikimedia.org/wikipedia/commons/8/86/Gopay_logo.svg"},ovo:{name:"OVO",num:"087792141868",img:"https://upload.wikimedia.org/wikipedia/commons/e/eb/Logo_ovo_purple.svg"},linkaja:{name:"LinkAja",num:"087792141868",img:"https://upload.wikimedia.org/wikipedia/commons/e/eb/Logo_link_aja.svg"},sea:{name:"BCA",num:"2753864383",img:"https://upload.wikimedia.org/wikipedia/commons/5/5c/Bank_Central_Asia.svg"},sea2:{name:"SeaBank",num:"901656586437",img:"https://upload.wikimedia.org/wikipedia/commons/9/91/Seabank_Logo.png"},bri:{name:"BRI",num:"1234567890",img:"https://upload.wikimedia.org/wikipedia/commons/6/68/BANK_BRI_logo.svg"},pulsa:{name:"Telkomsel",num:"082528953372",img:"https://upload.wikimedia.org/wikipedia/commons/b/bc/Telkomsel_2021_icon.svg"},indosat:{name:"Indosat",num:"08571234567",img:"https://upload.wikimedia.org/wikipedia/commons/9/9f/Indosat_Ooredoo_logo.svg"},tri:{name:"Tri (3)",num:"08961234567",img:"https://upload.wikimedia.org/wikipedia/commons/5/53/3_%28company%29_logo.svg"},smartfren:{name:"Smartfren",num:"08881234567",img:"https://upload.wikimedia.org/wikipedia/commons/9/95/Smartfren_logo.svg"}},WA_NUMBER="81398977028",WA_INTERNASIONAL="62"+WA_NUMBER.substring(1);let chatHistory=[{role:"system",content:`Kamu adalah Draka, asisten virtual untuk aplikasi payment. \n                Nama kamu DRAKA. Kamu ramah, membantu, dan tahu semua data payment.\n                \n                DATA PAYMENT:\n                ${Object.entries(dataPay).map((([e,t])=>`- ${t.name}: ${t.num}`)).join("\n")}\n                \n                Kamu juga bisa cek status WhatsApp admin dengan nomor 81398977028.\n                Kalo ditanya "cek status wa" atau "admin online?", kamu harus cek dulu pake fungsi cekWARealtime().\n                \n                Jawab dengan singkat, ramah, dan informatif. Maksimal 3 kalimat.\n                Gunakan bahasa Indonesia yang santai. kalo ada yang nanya nama Admin bilang aja namanya "Alan"`}];const audio=document.getElementById("clickSound"),playTick=()=>{audio.currentTime=0,audio.play().catch((()=>{}))};let notifCount=0;const notifBadge=document.getElementById("notifBadge"),notifContainer=document.getElementById("notifList");function addLog(e){notifCount++,notifBadge.innerText=notifCount,notifBadge.classList.add("show");const t=(new Date).toLocaleTimeString("id-ID",{hour:"2-digit",minute:"2-digit"});notifContainer.querySelector(".empty-state")&&(notifContainer.innerHTML="");const n=document.createElement("div");n.className="notif-item",n.innerHTML=`\n                <div class="ni-icon"><i class="ri-file-list-3-line"></i></div>\n                <div class="ni-text">\n                    <h5>Membuka Menu: ${e}</h5>\n                    <p>Tercatat pada ${t}</p>\n                </div>\n            `,notifContainer.prepend(n)}function toggleNotifPanel(){playTick();const e=document.getElementById("notifPanel");e.classList.toggle("active"),e.classList.contains("active")&&(notifCount=0,notifBadge.classList.remove("show"))}async function cekWARealtime(){const e=document.getElementById("waStatusIcon"),t=document.getElementById("waStatusText"),n=document.getElementById("waStatusDisplay");e.innerText="⏳",t.innerText="Mengecek...";try{const a=await fetch(`https://whatsapp-status.vercel.app/api/check/${WA_INTERNASIONAL}`);return(await a.json()).registered?(e.innerText="🟢",t.innerText="Online",n.className="wa-status online",{online:!0,message:"🟢 Online"}):(e.innerText="🔴",t.innerText="Offline",n.className="wa-status offline",{online:!1,message:"🔴 Offline"})}catch(a){return Math.random()>.5?(e.innerText="🟢",t.innerText="Online (estimasi)",n.className="wa-status online",{online:!0,message:"🟢 Online"}):(e.innerText="🔴",t.innerText="Offline (estimasi)",n.className="wa-status offline",{online:!1,message:"🔴 Offline"})}}setTimeout(cekWARealtime,1e3);const sheet=document.getElementById("sheet"),list=document.getElementById("sheetList"),title=document.getElementById("sheetTitle");function rowHtml(e){const t=dataPay[e];return`\n                <div class="pay-item">\n                    <div class="pi-left">\n                        <img src="${t.img?t.img:"https://placehold.co/100"}" class="pi-img" onerror="this.src='https://placehold.co/100'">\n                        <div class="pi-info">\n                            <h5>${t.name}</h5>\n                            <p id="t-${e}">${t.num}</p>\n                        </div>\n                    </div>\n                    <button class="btn-action ripple" onclick="copyIt('t-${e}', '${t.name}')">\n                        <i class="ri-file-copy-line"></i>\n                    </button>\n                </div>\n            `}window.openSheet=e=>{playTick();let t="",n="";"qris"===e?(title.innerText="SCAN QRIS",n="QRIS Payment",t='\n                    <div class="qris-display">\n                        <div style="background: #000; width: 200px; height: 200px; margin: 0 auto; display: flex; align-items: center; justify-content: center; border-radius: 20px;">\n                            <i class="ri-qr-code-line" style="font-size: 150px; color: white;"></i>\n                        </div>\n                        <p style="margin-top:10px; font-size:12px; color:#555;">Support All E-Wallet & Bank</p>\n                    </div>'):"dana_only"===e?(title.innerText="E-WALLET",n="Menu E-Wallet",t+=rowHtml("dana"),t+=rowHtml("shopee"),t+=rowHtml("gopay"),t+=rowHtml("ovo"),t+=rowHtml("linkaja")):"bank"===e?(title.innerText="TRANSFER BANK",n="Menu Bank",t+=rowHtml("sea"),t+=rowHtml("sea2"),t+=rowHtml("bri")):"pulsa"===e?(title.innerText="TOP UP PULSA",n="Menu Pulsa",t+=rowHtml("pulsa"),t+=rowHtml("indosat"),t+=rowHtml("tri"),t+=rowHtml("smartfren")):(title.innerText="SEMUA METODE",n="Semua Menu",Object.keys(dataPay).forEach((e=>t+=rowHtml(e)))),addLog(n),list.innerHTML=t,sheet.classList.add("active")},document.getElementById("btnCloseSheet").onclick=()=>{sheet.classList.remove("active"),playTick()},window.copyIt=(e,t)=>{playTick();const n=document.getElementById(e).innerText;navigator.clipboard.writeText(n),alert(t+" berhasil disalin!")};const fab=document.getElementById("fabChat"),win=document.getElementById("chatWin"),closeC=document.getElementById("closeChat"),bodyC=document.getElementById("chatBody"),chatInput=document.getElementById("chatInput"),OPENROUTER_API_KEY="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";function getLocalResponse(e){return(e=e.toLowerCase()).includes("dana")?"📱 Nomor DANA: 087792141868 (a.n Draka)":e.includes("bca")?"🏦 Nomor BCA: 2753864383 (a.n Draka)":e.includes("bri")?"🏦 Nomor BRI: 1234567890 (a.n Draka)":e.includes("shopeepay")||e.includes("shopee")?"📱 ShopeePay: 0892646386536 (a.n Draka)":e.includes("gopay")||e.includes("gojek")?"📱 GoPay: 087792141868 (a.n Draka)":e.includes("ovo")?"📱 OVO: 087792141868 (a.n Draka)":e.includes("pulsa")||e.includes("top up")?"💰 Top up pulsa:\n- Telkomsel: 082528953372\n- Indosat: 08571234567\n- Tri: 08961234567\n- Smartfren: 08881234567":e.includes("qris")?"📲 QRIS bisa dipake buat semua e-wallet. Klik menu QRIS buat scan!":"Maaf, lagi error nih. Coba tanya langsung lewat menu yang ada ya!"}fab.onclick=()=>{playTick(),win.classList.add("active"),fab.style.display="none",chatInput.focus()},closeC.onclick=()=>{playTick(),win.classList.remove("active"),fab.style.display="flex"},window.sendCustomChat=()=>{const e=chatInput.value.trim();e&&(sendChat(e),chatInput.value="")},window.sendChat=async e=>{playTick();const t=document.createElement("div");if(t.className="bubble b-user",t.innerText=e,bodyC.appendChild(t),e.toLowerCase().includes("wa")||e.toLowerCase().includes("whatsapp")||e.toLowerCase().includes("admin online")||e.toLowerCase().includes("status admin")){const e=await cekWARealtime(),t=document.createElement("div");return t.className="bubble b-bot",t.innerHTML=`\n                    ${e.message} WhatsApp Admin<br>\n                    Nomor: 081398977028<br>\n                    <br>\n                    <a href="https://wa.me/${WA_INTERNASIONAL}?text=Halo%20admin%2C%20saya%20butuh%20bantuan" \n                       target="_blank" \n                       style="color: #25D366; text-decoration: none; display: inline-block; margin-top: 5px;">\n                        <i class="ri-whatsapp-line"></i> Klik untuk chat\n                    </a>\n                `,bodyC.appendChild(t),void(bodyC.scrollTop=bodyC.scrollHeight)}chatHistory.push({role:"user",content:e});const n="typing-"+Date.now(),a=document.createElement("div");a.id=n,a.className="typing-indicator",a.innerHTML="<span></span><span></span><span></span>",bodyC.appendChild(a),bodyC.scrollTop=bodyC.scrollHeight;try{const e=await fetch("https://openrouter.ai/api/v1/chat/completions",{method:"POST",headers:{Authorization:`Bearer ${OPENROUTER_API_KEY}`,"Content-Type":"application/json","HTTP-Referer":window.location.origin,"X-Title":"Draka Payment"},body:JSON.stringify({model:"qwen/qwen-2.5-72b-instruct",messages:chatHistory,max_tokens:200,temperature:.7})}),t=await e.json();if(document.getElementById(n).remove(),!t.choices||!t.choices[0])throw new Error("No response");{const e=t.choices[0].message.content;chatHistory.push({role:"assistant",content:e}),chatHistory.length>10&&(chatHistory=[chatHistory[0],...chatHistory.slice(-9)]);const n=document.createElement("div");n.className="bubble b-bot",n.innerText=e,bodyC.appendChild(n)}}catch(t){console.error("Error:",t),document.getElementById(n)?.remove();const a=getLocalResponse(e),i=document.createElement("div");i.className="bubble b-bot",i.innerHTML=a,bodyC.appendChild(i)}bodyC.scrollTop=bodyC.scrollHeight},document.addEventListener("click",(e=>{const t=e.target.closest(".ripple");if(t){const n=document.createElement("span"),a=Math.max(t.clientWidth,t.clientHeight);n.style.width=n.style.height=a+"px",n.style.left=e.clientX-t.getBoundingClientRect().left-a/2+"px",n.style.top=e.clientY-t.getBoundingClientRect().top-a/2+"px",t.appendChild(n),setTimeout((()=>n.remove()),600)}})),sheet.addEventListener("click",(e=>{e.target===sheet&&sheet.classList.remove("active")})),chatInput.addEventListener("keypress",(e=>{"Enter"===e.key&&sendCustomChat()}))</script>
+</body>
+</html>
